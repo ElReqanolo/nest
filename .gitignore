@@ -33,3 +33,7 @@ yarn-error.log
 /packages/graphql
 /benchmarks/memory
 build/config\.gypi
+
+# Obsidian
+.obsidian/workspace*.json
+.obsidian/cache
